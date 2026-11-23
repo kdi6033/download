@@ -1,13 +1,13 @@
 # i2r_server 펌웨어
 
 i2r PLC(i2r-02, i2r-03, i2r-04)용 펌웨어입니다. 공식 펌웨어(이 저장소 맨 위, i2r.link 전용)와 따로 둡니다.
-소스: https://github.com/kdi6033/i2r-server/tree/main/examples
+소스: https://github.com/kdi6033/i2r-server (폴더 이름이 그룹 이름: standalone, local, aws)
 
 | 폴더 | 구성 | 상태 |
 |---|---|:---:|
 | `standalone/` | ① 보드 혼자 동작. 보드가 웹서버가 되어 같은 공유기의 휴대폰, PC에서 `http://i2r.local`로 제어 | ✅ |
 | `local/` | ② 현장 서버: PLC 여러 대 + i2r-05(MQTT 서버) | 🛠️ |
-| `cloud/` | ③ 클라우드: 아마존 서버 | 🛠️ |
+| `aws/` | ③ 아마존(AWS) 서버와 연결 | 🛠️ |
 
 ## standalone 쓰는 법
 
