@@ -43,6 +43,7 @@
 | 위치 | 내용 |
 |---|---|
 | `모델이름.ino.merged.bin` | 모델별 펌웨어 (예: `i2r-02.ino.merged.bin`, `otto.ino.merged.bin`) |
+| [`i2r_server/`](i2r_server/) | i2r.link 없이 쓰는 펌웨어. **혼자 동작**(`standalone/`)과 **현장 서버**(`local/`). 설치는 같은 화면 맨 아래 "i2r_server 펌웨어"에서 합니다. 소스: [i2r-server](https://github.com/kdi6033/i2r-server) |
 | `images/모델이름.png` | 펌웨어 다운로드 페이지에 나오는 모델 사진 |
 
 새 모델을 추가할 때는 펌웨어와 사진을 **같은 모델 이름**으로 올리면 다운로드 페이지에 자동으로 나타납니다.
